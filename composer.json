@@ -89,6 +89,11 @@
         "allow-plugins": {
             "pestphp/pest-plugin": true,
             "php-http/discovery": true
+        },
+        "audit": {
+            "ignore": {
+                "PKSA-88pq-9bwm-q4nh": "laravel/mcp is dev-only (via laravel/boost) and the MCP client OAuth discovery is unused. Remove once a patched release ships."
+            }
         }
     },
     "minimum-stability": "stable",
