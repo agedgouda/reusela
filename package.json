@@ -11,7 +11,7 @@
         "autoprefixer": "^10.7.1",
         "axios": "^1.23.0",
         "concurrently": "^10.1.0",
-        "laravel-vite-plugin": "^3.2.1",
+        "laravel-vite-plugin": "^3.2.2",
         "tailwindcss": "^4.0.7",
         "vite": "^8.4.5"
     },
